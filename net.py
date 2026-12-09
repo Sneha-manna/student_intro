@@ -20,7 +20,7 @@ def start_server():
 
 
 
-import socket
+'''import socket
 import threading
 
 def start_server():
@@ -73,6 +73,12 @@ server_thread.start()
 
 start_client()
 
-server_thread.join()
+server_thread.join()'''
 
 
+import re 
+pattern = r"hello"
+text = "hello world"
+match = re.search(pattern, text)
+match = re.search(pattern, text)
+print(f"Found: {bool(match)}")
